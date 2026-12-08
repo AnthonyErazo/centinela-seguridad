@@ -1,0 +1,21 @@
+{
+  "_nota": "EJEMPLO SINTETICO; no representa un escaneo realizado ni una VM comprobada.",
+  "started_at": 1796688000,
+  "scope": {"networks": [], "hosts": ["192.168.56.101"]},
+  "phases": {
+    "host_discovery": {"live_hosts": ["192.168.56.101"]},
+    "per_host": {
+      "192.168.56.101": {
+        "open_ports": [{"port": 21}, {"port": 23}, {"port": 80}],
+        "services": [
+          {"port": 21, "protocol": "tcp", "service": "ftp", "product": "vsftpd", "version": "2.3.4"},
+          {"port": 23, "protocol": "tcp", "service": "telnet", "product": "telnetd", "version": ""},
+          {"port": 80, "protocol": "tcp", "service": "http", "product": "Servidor de ejemplo", "version": ""}
+        ],
+        "web": {"http": {"server": "Servidor de ejemplo", "title": "Ejemplo sintético", "interesting_paths": [{"path": "/.env", "status": 200}]}}
+      }
+    }
+  },
+  "agent_runs": [],
+  "blocked_targets": []
+}

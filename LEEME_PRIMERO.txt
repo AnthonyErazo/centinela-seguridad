@@ -1,0 +1,83 @@
+PC 02 - CENTINELA / IA DEFENSIVA - GRUPO 04
+=========================================
+
+Esta carpeta corresponde SOLO a la aplicacion (PC 02).
+La Monografia 02 se entrega aparte, en la carpeta Monografia_02.
+
+ABRIR LA APLICACION
+1. Tener Python 3.10 o posterior instalado (en el equipo de desarrollo se verifico Python 3.12).
+2. Hacer doble clic en INICIAR.cmd.
+3. Se abre el navegador en http://127.0.0.1:8765.
+4. Mantener abierta la consola. Para finalizar, presionar Ctrl+C en ella.
+No necesita pip install, claves de API, Nmap ni Internet para la demostracion.
+Es una aplicacion Python con lanzador Windows; no es un .exe autonomo.
+Si el puerto esta ocupado: python app/server.py --port 8766
+En Linux/macOS: python3 app/server.py
+
+QUE ENTREGO EL PROFESOR Y QUE ANADIMOS
+- framework_profesor/: copia sin modificar del recon_framework del docente.
+  Descubre hosts, puertos, servicios, DNS y recursos web. Usa Nmap y dig.
+  No contiene un modelo de IA ni respuesta a incidentes.
+- app/: desarrollo de esta PC. Detecta configuraciones, analiza dependencias,
+  clasifica eventos con un modelo aprendido, aplica un playbook local,
+  verifica la contencion y permite recuperar el servicio.
+- integrar_recon.py: extension offline que recibe el JSON del profesor.
+  La misma integracion esta disponible en Analizar archivos > Abrir reporte.
+
+FLUJO DE INTEGRACION
+recon_framework -> reporte.json -> Centinela -> hallazgos -> revision / respuesta
+
+La consigna recibida no exige expresamente modificar el codigo del profesor.
+Se lo reutiliza como productor de inventario; no se afirma que la nueva app
+ejecute sus cinco agentes automaticamente. Su copia conserva el original.
+No se ejecutaron Nmap/dig ni las VMs Kali/Metasploitable durante esta entrega.
+
+DOS RECORRIDOS PARA EXPONER
+A. AUDITORIA REAL
+   Analizar archivos > Usar proyecto de ejemplo.
+   Lee package.json historico real de OWASP Juice Shop v12.0.0, commit 3916335.
+   Detecta dos versiones declaradas afectadas: jsonwebtoken 0.4.0 y
+   sanitize-html 1.4.2. Express ^4.17.1 se marca pendiente de lockfile.
+   Preparar tareas crea un caso de revision; NO instala parches.
+   Se conservan los JSON, avisos, URL y hash de procedencia en casos_publicos/.
+   No se descarga ni ejecuta el codigo de Juice Shop; no contiene malware.
+   Catalogo acotado: 3 avisos. No equivale a npm audit completo.
+B. LABORATORIO LOCAL
+   Abrir Probar respuesta y seguir la accion principal de cada paso:
+   detectar -> trafico normal -> incidente de prueba -> recuperar.
+   Peticiones, cabeceras y bloqueos HTTP son reales en un servicio propio.
+   El trafico y el entrenamiento son sinteticos y se indican en pantalla.
+   El playbook no modifica firewall, antivirus, cuentas ni otros servicios.
+
+QUE PARTE ES IA
+Gaussian Naive Bayes aprende medias y varianzas de 240 ventanas sinteticas.
+Clasifica solicitudes, fallos 401 y accesos a rutas sensibles en 60 segundos.
+El umbral es 0.90. Las reglas CVE de dependencias NO son el modelo de IA.
+No se ha validado deteccion de ataques reales con este modelo.
+
+COMO USAR UN REPORTE REAL DEL FRAMEWORK
+En un laboratorio aislado autorizado, ejecutar el coordinador segun la guia
+del profesor. Copiar su JSON y abrir Analizar archivos > Abrir reporte.
+Alternativa por consola:
+  python integrar_recon.py ruta/al/reporte.json
+Prueba del contrato con el fixture incluido (SINTETICO):
+  python integrar_recon.py ejemplo_recon_sintetico.json
+No confundir el fixture con un escaneo realizado.
+
+PRUEBAS Y EVIDENCIA
+- VALIDAR.cmd: seis pruebas y reproduccion HTTP local.
+- evidencias/: resultados de la validacion entregada, CSV y parametros.
+- sesiones/: resultados nuevos, separados por ejecucion.
+- Actividad > Descargar informe: descarga un JSON para la exposicion.
+- app/test_system.py: pruebas de alcance, importacion, modelo y respuesta.
+Al cerrar la app desaparece el estado del servicio ficticio. Los reportes
+permanecen en disco, pero la app no restaura automaticamente sesiones previas.
+
+LIMITES
+Las versiones publicas afectadas no prueban explotacion ni instalacion en tu PC.
+La recuperacion local abre /private conservando las correcciones; Reiniciar
+prueba restaura intencionalmente solo los fallos ficticios del laboratorio.
+La bitacora con hashes no es una firma ni almacenamiento inmutable.
+Las decisiones de produccion requieren datos representativos y autorizacion.
+
+Consultar Guia_PC02_Exposicion.pdf para la demostracion y revision del framework.

@@ -1,0 +1,16 @@
+{
+  "project": "OWASP Juice Shop",
+  "release": "v12.0.0",
+  "commit_prefix": "3916335",
+  "source": "https://raw.githubusercontent.com/juice-shop/juice-shop/3916335/package.json",
+  "repository": "https://github.com/juice-shop/juice-shop/tree/v12.0.0",
+  "retrieved_at": "2026-12-08T16:42:19.339990+00:00",
+  "sha256": "50e8673d95bc268ffaa870a8a6e76051c18e9d0c0cc4989fe912ee5b29a39dd4",
+  "bytes": 6076,
+  "type": "Manifest público real, histórico. No se descargó ni ejecutó la aplicación.",
+  "advisories": [
+    "GHSA-c7hr-j4mj-j2w6",
+    "GHSA-3j7m-hmh3-9jmp",
+    "GHSA-rv95-896h-c2vc"
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "file": "config.example.json",
+    "sha256": "65bd34938f949463eab9746eb6e1f1516c4fb35f94225a82f500a332b7d626d1",
+    "identico": true
+  },
+  {
+    "file": "coordinator.py",
+    "sha256": "00efd63409590f685db80dc091272275f21dc78df11f2fb786cad5e22f2f61b7",
+    "identico": true
+  },
+  {
+    "file": "README.md",
+    "sha256": "69f649f1053b3cec4d14d6b3ffdfe0d14033b68b70ff4c66c4c41f1e35fb6c4d",
+    "identico": true
+  },
+  {
+    "file": "report.py",
+    "sha256": "21b65d0e37349c19c0cd20ae90b82659293dbaa9da1b25e2aba1c1b5d3e4a895",
+    "identico": true
+  },
+  {
+    "file": "requirements.txt",
+    "sha256": "5e514a14e309a7b145c4f000e092b486d150f8ad34e940750df81b1a873472ce",
+    "identico": true
+  },
+  {
+    "file": "scope.example.json",
+    "sha256": "ca98e15647ed6fa726d0102e0d628550150a2e67729e2f60594de2416587602f",
+    "identico": true
+  },
+  {
+    "file": "scope.py",
+    "sha256": "5ff06ccf189a065334226ec4917f7cfdcdd386163f81457e694ec45a7bb8c438",
+    "identico": true
+  },
+  {
+    "file": "agents\\base.py",
+    "sha256": "81959e00a2f614305db52066ce3b24126394c101121ba94fa810ebee5dcc23a0",
+    "identico": true
+  },
+  {
+    "file": "agents\\dns_enum.py",
+    "sha256": "97429c59c0062a5ce5f962db79d2d2c0d674f46d0bfa031fdd41b14a39c55acb",
+    "identico": true
+  },
+  {
+    "file": "agents\\host_discovery.py",
+    "sha256": "3b9d0c47fded47c9c7c985274ff7f313df9bbd47ca138017ae6b77c455999014",
+    "identico": true
+  },
+  {
+    "file": "agents\\port_scan.py",
+    "sha256": "090aa976711c0d131ed33b84d19d68d0377730a3ac29700caefdd9e625adc18a",
+    "identico": true
+  },
+  {
+    "file": "agents\\service_enum.py",
+    "sha256": "6b4fc50a2487d7ab8a49bbfc80f914c4da87c8c74b2715efd7ac0f07f221d292",
+    "identico": true
+  },
+  {
+    "file": "agents\\web_discovery.py",
+    "sha256": "1ce6fb0a4c3e86d2295d1bff12eb06257fcc71cab18413bced3f2e177ff1365c",
+    "identico": true
+  },
+  {
+    "file": "agents\\__init__.py",
+    "sha256": "b62277950f8274cb7158b9b90640938985c4b95d8a3cf721af4162f4afc447d6",
+    "identico": true
+  }
+]

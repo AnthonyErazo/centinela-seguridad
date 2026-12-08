@@ -1,0 +1,11 @@
+test_chain_and_persistence (__main__.SystemTests.test_chain_and_persistence) ... ok
+test_detection_containment_recovery (__main__.SystemTests.test_detection_containment_recovery) ... ok
+test_import_contract (__main__.SystemTests.test_import_contract) ... ok
+test_model_reproducibility (__main__.SystemTests.test_model_reproducibility) ... ok
+test_real_public_case (__main__.SystemTests.test_real_public_case) ... ok
+test_scope_and_routes (__main__.SystemTests.test_scope_and_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 8.976s
+
+OK

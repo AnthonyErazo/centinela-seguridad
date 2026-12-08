@@ -1,0 +1,590 @@
+{
+  "phase": "Recuperado",
+  "target": "http://127.0.0.1:59433",
+  "findings": [],
+  "incidents": [
+    {
+      "id": "INC-001",
+      "at": "2026-12-08T17:01:01.637437+00:00",
+      "status": "Recuperado",
+      "classification": {
+        "features": [
+          22,
+          12,
+          5
+        ],
+        "score": 0.9999999999983649,
+        "threshold": 0.9,
+        "label": "Incidente probable",
+        "warning": "Puntuación de modelo sintético; no es probabilidad calibrada de ataque real."
+      },
+      "events": [
+        {
+          "at": 1796749260.3688545,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.4217188,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.473655,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.5426092,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.6126747,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.6741767,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.745594,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.8075962,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.865261,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.9228072,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749260.9888175,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749261.047531,
+          "path": "/login",
+          "status": 401
+        },
+        {
+          "at": 1796749261.1132689,
+          "path": "/.env",
+          "status": 200
+        },
+        {
+          "at": 1796749261.1796439,
+          "path": "/.env",
+          "status": 200
+        },
+        {
+          "at": 1796749261.2407002,
+          "path": "/.env",
+          "status": 200
+        },
+        {
+          "at": 1796749261.2954433,
+          "path": "/.env",
+          "status": 200
+        },
+        {
+          "at": 1796749261.3499298,
+          "path": "/.env",
+          "status": 200
+        },
+        {
+          "at": 1796749261.3989856,
+          "path": "/",
+          "status": 200
+        },
+        {
+          "at": 1796749261.4602532,
+          "path": "/",
+          "status": 200
+        },
+        {
+          "at": 1796749261.521756,
+          "path": "/",
+          "status": 200
+        },
+        {
+          "at": 1796749261.5787694,
+          "path": "/",
+          "status": 200
+        },
+        {
+          "at": 1796749261.6364388,
+          "path": "/",
+          "status": 200
+        }
+      ],
+      "previous": {
+        "hardened": false,
+        "blocked": false
+      },
+      "verified": true,
+      "containment_ms": 108.987,
+      "recovery_verified": true
+    }
+  ],
+  "scanned": true,
+  "classification": {
+    "features": [
+      22,
+      12,
+      5
+    ],
+    "score": 0.9999999999983649,
+    "threshold": 0.9,
+    "label": "Incidente probable",
+    "warning": "Puntuación de modelo sintético; no es probabilidad calibrada de ataque real."
+  },
+  "evaluation": {
+    "tipo": "Datos sintéticos; no valida rendimiento en producción",
+    "semilla_train": 42,
+    "semilla_test": 2026,
+    "n_train": 240,
+    "umbral": 0.9,
+    "modelo": {
+      "tp": 55,
+      "fp": 0,
+      "tn": 60,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348,
+      "accuracy": 0.9583333333333334,
+      "n": 120
+    },
+    "baseline_fallos_8": {
+      "tp": 47,
+      "fp": 0,
+      "tn": 60,
+      "fn": 13,
+      "precision": 1.0,
+      "recall": 0.7833333333333333,
+      "f1": 0.8785046728971964,
+      "accuracy": 0.8916666666666667,
+      "n": 120
+    },
+    "parametros": [
+      {
+        "prior": 0.5,
+        "means": [
+          9.275,
+          1.9666666666666666,
+          1.0416666666666667
+        ],
+        "variances": [
+          19.949375,
+          2.9988888888888883,
+          0.873263888888889
+        ]
+      },
+      {
+        "prior": 0.5,
+        "means": [
+          20.941666666666666,
+          11.466666666666667,
+          5.166666666666667
+        ],
+        "variances": [
+          58.388263888888886,
+          20.69888888888889,
+          8.772222222222222
+        ]
+      }
+    ],
+    "features": [
+      "solicitudes_60s",
+      "fallos_60s",
+      "rutas_sensibles_60s"
+    ]
+  },
+  "audit": [
+    {
+      "seq": 1,
+      "at": "2026-12-08T17:00:59.733542+00:00",
+      "action": "inicio",
+      "data": {
+        "target": "http://127.0.0.1:59433",
+        "scope": "Servicio propio en loopback"
+      },
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "61173351f2d4a990a8c547fe9e6edcf9a575e08e80ba7595cdc449eb0555fa2d"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-08T17:00:59.866903+00:00",
+      "action": "deteccion",
+      "data": {
+        "findings": [
+          {
+            "id": "content-security-policy",
+            "severity": "Media",
+            "title": "Falta Content-Security-Policy",
+            "evidence": "GET / -> 200, cabecera ausente",
+            "action": "Aplicar cabecera al laboratorio"
+          },
+          {
+            "id": "x-content-type-options",
+            "severity": "Media",
+            "title": "Falta X-Content-Type-Options",
+            "evidence": "GET / -> 200, cabecera ausente",
+            "action": "Aplicar cabecera al laboratorio"
+          },
+          {
+            "id": "exposed-config",
+            "severity": "Alta",
+            "title": "Archivo de configuración de prueba expuesto",
+            "evidence": "GET /.env -> 200 y marcador ficticio confirmado",
+            "action": "Denegar /.env"
+          }
+        ],
+        "target": "http://127.0.0.1:59433"
+      },
+      "previous": "61173351f2d4a990a8c547fe9e6edcf9a575e08e80ba7595cdc449eb0555fa2d",
+      "hash": "f276775983e7f7f33fd9442642dd295b976a46542f6a677480075aaada41c508"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-08T17:01:00.313542+00:00",
+      "action": "clasificacion",
+      "data": {
+        "features": [
+          8,
+          1,
+          0
+        ],
+        "score": 0.0005865278723896047,
+        "threshold": 0.9,
+        "label": "Actividad normal",
+        "warning": "Puntuación de modelo sintético; no es probabilidad calibrada de ataque real."
+      },
+      "previous": "f276775983e7f7f33fd9442642dd295b976a46542f6a677480075aaada41c508",
+      "hash": "dcbfcc110c6fa8a3058ce5a71e261198da46b87b43b38c88232637108c73b7b0"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-08T17:01:01.637437+00:00",
+      "action": "clasificacion",
+      "data": {
+        "features": [
+          22,
+          12,
+          5
+        ],
+        "score": 0.9999999999983649,
+        "threshold": 0.9,
+        "label": "Incidente probable",
+        "warning": "Puntuación de modelo sintético; no es probabilidad calibrada de ataque real."
+      },
+      "previous": "dcbfcc110c6fa8a3058ce5a71e261198da46b87b43b38c88232637108c73b7b0",
+      "hash": "856ec851acb03d2e5309a52c7a798277f1273450a5d0ddae70f13f6f55883343"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-08T17:01:01.637437+00:00",
+      "action": "incidente_abierto",
+      "data": {
+        "id": "INC-001"
+      },
+      "previous": "856ec851acb03d2e5309a52c7a798277f1273450a5d0ddae70f13f6f55883343",
+      "hash": "125efcc1e8a9ca746c2313124c91c1d2b1ddb2e3e71f5027bcd72caa11023322"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-08T17:01:01.637437+00:00",
+      "action": "respaldo_previo",
+      "data": {
+        "hardened": false,
+        "blocked": false
+      },
+      "previous": "125efcc1e8a9ca746c2313124c91c1d2b1ddb2e3e71f5027bcd72caa11023322",
+      "hash": "9f929ec72409c7f18dc795b46551188854b5bc23e6bce4a8bd644018f40bc04a"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-08T17:01:01.746466+00:00",
+      "action": "playbook_local",
+      "data": {
+        "id": "INC-001",
+        "verified": true,
+        "changes": [
+          "cabeceras",
+          "denegar /.env",
+          "contener /private"
+        ],
+        "containment_ms": 108.987
+      },
+      "previous": "9f929ec72409c7f18dc795b46551188854b5bc23e6bce4a8bd644018f40bc04a",
+      "hash": "aa1ab8ff4faf04023680d7f2092f8e89534eb84158c45467ef2caccebf87375c"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-08T17:01:01.869712+00:00",
+      "action": "deteccion",
+      "data": {
+        "findings": [],
+        "target": "http://127.0.0.1:59433"
+      },
+      "previous": "aa1ab8ff4faf04023680d7f2092f8e89534eb84158c45467ef2caccebf87375c",
+      "hash": "588b4f294b23b04bfdb5bd75ed197137c987a4c6fd6af7ef1cbfa272e07f8590"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-08T17:01:02.199444+00:00",
+      "action": "recuperacion",
+      "data": {
+        "verified": true,
+        "hardening_preserved": true
+      },
+      "previous": "588b4f294b23b04bfdb5bd75ed197137c987a4c6fd6af7ef1cbfa272e07f8590",
+      "hash": "a7bbaa5705a7d8f7af394cbb66158a6a2c9cd5c4a1a0fae087339f8f5ef1afab"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-08T17:01:02.292478+00:00",
+      "action": "auditoria_caso_publico",
+      "data": {
+        "name": "juice-shop",
+        "version": "12.0.0",
+        "source": {
+          "project": "OWASP Juice Shop",
+          "release": "v12.0.0",
+          "commit_prefix": "3916335",
+          "source": "https://raw.githubusercontent.com/juice-shop/juice-shop/3916335/package.json",
+          "repository": "https://github.com/juice-shop/juice-shop/tree/v12.0.0",
+          "retrieved_at": "2026-12-08T16:42:19.339990+00:00",
+          "sha256": "50e8673d95bc268ffaa870a8a6e76051c18e9d0c0cc4989fe912ee5b29a39dd4",
+          "bytes": 6076,
+          "type": "Manifest público real, histórico. No se descargó ni ejecutó la aplicación.",
+          "advisories": [
+            "GHSA-c7hr-j4mj-j2w6",
+            "GHSA-3j7m-hmh3-9jmp",
+            "GHSA-rv95-896h-c2vc"
+          ]
+        },
+        "dependencies": 66,
+        "covered": 3,
+        "catalog_size": 3,
+        "findings": [
+          {
+            "package": "jsonwebtoken",
+            "version": "0.4.0",
+            "path": "jsonwebtoken",
+            "fixed": "4.2.2",
+            "id": "GHSA-c7hr-j4mj-j2w6",
+            "cve": "CVE-2015-9235",
+            "title": "Omisión de verificación de tokens",
+            "severity": "Crítica",
+            "status": "Versión declarada afectada",
+            "confirmed_version": true,
+            "source": "https://github.com/advisories/GHSA-c7hr-j4mj-j2w6",
+            "action": "Para este aviso, la primera corrección es 4.2.2. Seleccionar una versión mantenida, revisar otros avisos y probar compatibilidad.",
+            "limitation": "Coincidencia de versión; no prueba explotación ni instalación en este equipo."
+          },
+          {
+            "package": "sanitize-html",
+            "version": "1.4.2",
+            "path": "sanitize-html",
+            "fixed": "1.4.3",
+            "id": "GHSA-3j7m-hmh3-9jmp",
+            "cve": "CVE-2016-1000237",
+            "title": "Saneamiento HTML incompleto / XSS",
+            "severity": "Media",
+            "status": "Versión declarada afectada",
+            "confirmed_version": true,
+            "source": "https://github.com/advisories/GHSA-3j7m-hmh3-9jmp",
+            "action": "Para este aviso, la primera corrección es 1.4.3. Seleccionar una versión mantenida, revisar otros avisos y probar compatibilidad.",
+            "limitation": "Coincidencia de versión; no prueba explotación ni instalación en este equipo."
+          },
+          {
+            "package": "express",
+            "version": "^4.17.1",
+            "path": "express",
+            "fixed": "4.19.2",
+            "id": "GHSA-rv95-896h-c2vc",
+            "cve": "CVE-2024-29041",
+            "title": "Redirección abierta con URL malformada",
+            "severity": "Por verificar",
+            "status": "Rango sin resolver: requiere lockfile",
+            "confirmed_version": false,
+            "source": "https://github.com/advisories/GHSA-rv95-896h-c2vc",
+            "action": "Para este aviso, la primera corrección es 4.19.2. Seleccionar una versión mantenida, revisar otros avisos y probar compatibilidad.",
+            "limitation": "Coincidencia de versión; no prueba explotación ni instalación en este equipo."
+          }
+        ],
+        "confirmed": 2,
+        "unresolved": 1,
+        "coverage_note": "Catálogo educativo de 3 avisos. Ausencia de hallazgos no equivale a proyecto seguro.",
+        "response_plan": null
+      },
+      "previous": "a7bbaa5705a7d8f7af394cbb66158a6a2c9cd5c4a1a0fae087339f8f5ef1afab",
+      "hash": "8613ba318e453e6b92cfd44b91fa9423ae497fa5067b9fe33d8629cdd8f5a5ad"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-08T17:01:02.292478+00:00",
+      "action": "importacion_offline_ejemplo",
+      "data": {
+        "hosts": 1,
+        "findings": [
+          {
+            "host": "192.168.56.101",
+            "id": "CVE-2011-2523",
+            "severity": "Alta",
+            "status": "Potencial: requiere validar procedencia del binario",
+            "evidence": "vsftpd 2.3.4; solo distribuciones comprometidas del 30/06 al 03/07 de 2011",
+            "action": "Verificar paquete y sustituirlo desde fuente confiable; sin explotación",
+            "source": "https://nvd.nist.gov/vuln/detail/CVE-2011-2523"
+          },
+          {
+            "host": "192.168.56.101",
+            "id": "TELNET",
+            "severity": "Media",
+            "status": "Revisión manual",
+            "evidence": "Servicio identificado como telnet",
+            "action": "Validar uso y migrar a SSH",
+            "source": "Inventario importado"
+          },
+          {
+            "host": "192.168.56.101",
+            "id": "RUTA-SENSIBLE",
+            "severity": "Alta",
+            "status": "Potencial: HEAD no confirma contenido",
+            "evidence": "http /.env HTTP 200",
+            "action": "Validar falso positivo y denegar publicación",
+            "source": "Reporte del profesor"
+          }
+        ],
+        "failed_agents": [],
+        "notice": "Análisis offline. No contacta hosts ni aplica cambios. Catálogo CVE limitado a una firma educativa."
+      },
+      "previous": "8613ba318e453e6b92cfd44b91fa9423ae497fa5067b9fe33d8629cdd8f5a5ad",
+      "hash": "c6817eee186a09d91af848c39e865e7f05dec9babf735bff5ade144fead4e8d4"
+    }
+  ],
+  "imported": {
+    "hosts": 1,
+    "findings": [
+      {
+        "host": "192.168.56.101",
+        "id": "CVE-2011-2523",
+        "severity": "Alta",
+        "status": "Potencial: requiere validar procedencia del binario",
+        "evidence": "vsftpd 2.3.4; solo distribuciones comprometidas del 30/06 al 03/07 de 2011",
+        "action": "Verificar paquete y sustituirlo desde fuente confiable; sin explotación",
+        "source": "https://nvd.nist.gov/vuln/detail/CVE-2011-2523"
+      },
+      {
+        "host": "192.168.56.101",
+        "id": "TELNET",
+        "severity": "Media",
+        "status": "Revisión manual",
+        "evidence": "Servicio identificado como telnet",
+        "action": "Validar uso y migrar a SSH",
+        "source": "Inventario importado"
+      },
+      {
+        "host": "192.168.56.101",
+        "id": "RUTA-SENSIBLE",
+        "severity": "Alta",
+        "status": "Potencial: HEAD no confirma contenido",
+        "evidence": "http /.env HTTP 200",
+        "action": "Validar falso positivo y denegar publicación",
+        "source": "Reporte del profesor"
+      }
+    ],
+    "failed_agents": [],
+    "notice": "Análisis offline. No contacta hosts ni aplica cambios. Catálogo CVE limitado a una firma educativa."
+  },
+  "dependency_audit": {
+    "name": "juice-shop",
+    "version": "12.0.0",
+    "source": {
+      "project": "OWASP Juice Shop",
+      "release": "v12.0.0",
+      "commit_prefix": "3916335",
+      "source": "https://raw.githubusercontent.com/juice-shop/juice-shop/3916335/package.json",
+      "repository": "https://github.com/juice-shop/juice-shop/tree/v12.0.0",
+      "retrieved_at": "2026-12-08T16:42:19.339990+00:00",
+      "sha256": "50e8673d95bc268ffaa870a8a6e76051c18e9d0c0cc4989fe912ee5b29a39dd4",
+      "bytes": 6076,
+      "type": "Manifest público real, histórico. No se descargó ni ejecutó la aplicación.",
+      "advisories": [
+        "GHSA-c7hr-j4mj-j2w6",
+        "GHSA-3j7m-hmh3-9jmp",
+        "GHSA-rv95-896h-c2vc"
+      ]
+    },
+    "dependencies": 66,
+    "covered": 3,
+    "catalog_size": 3,
+    "findings": [
+      {
+        "package": "jsonwebtoken",
+        "version": "0.4.0",
+        "path": "jsonwebtoken",
+        "fixed": "4.2.2",
+        "id": "GHSA-c7hr-j4mj-j2w6",
+        "cve": "CVE-2015-9235",
+        "title": "Omisión de verificación de tokens",
+        "severity": "Crítica",
+        "status": "Versión declarada afectada",
+        "confirmed_version": true,
+        "source": "https://github.com/advisories/GHSA-c7hr-j4mj-j2w6",
+        "action": "Para este aviso, la primera corrección es 4.2.2. Seleccionar una versión mantenida, revisar otros avisos y probar compatibilidad.",
+        "limitation": "Coincidencia de versión; no prueba explotación ni instalación en este equipo."
+      },
+      {
+        "package": "sanitize-html",
+        "version": "1.4.2",
+        "path": "sanitize-html",
+        "fixed": "1.4.3",
+        "id": "GHSA-3j7m-hmh3-9jmp",
+        "cve": "CVE-2016-1000237",
+        "title": "Saneamiento HTML incompleto / XSS",
+        "severity": "Media",
+        "status": "Versión declarada afectada",
+        "confirmed_version": true,
+        "source": "https://github.com/advisories/GHSA-3j7m-hmh3-9jmp",
+        "action": "Para este aviso, la primera corrección es 1.4.3. Seleccionar una versión mantenida, revisar otros avisos y probar compatibilidad.",
+        "limitation": "Coincidencia de versión; no prueba explotación ni instalación en este equipo."
+      },
+      {
+        "package": "express",
+        "version": "^4.17.1",
+        "path": "express",
+        "fixed": "4.19.2",
+        "id": "GHSA-rv95-896h-c2vc",
+        "cve": "CVE-2024-29041",
+        "title": "Redirección abierta con URL malformada",
+        "severity": "Por verificar",
+        "status": "Rango sin resolver: requiere lockfile",
+        "confirmed_version": false,
+        "source": "https://github.com/advisories/GHSA-rv95-896h-c2vc",
+        "action": "Para este aviso, la primera corrección es 4.19.2. Seleccionar una versión mantenida, revisar otros avisos y probar compatibilidad.",
+        "limitation": "Coincidencia de versión; no prueba explotación ni instalación en este equipo."
+      }
+    ],
+    "confirmed": 2,
+    "unresolved": 1,
+    "coverage_note": "Catálogo educativo de 3 avisos. Ausencia de hallazgos no equivale a proyecto seguro.",
+    "response_plan": null
+  },
+  "hardened": true,
+  "blocked": false
+}
