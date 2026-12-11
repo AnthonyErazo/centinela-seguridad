@@ -31,12 +31,11 @@ python app/server.py --port 8766
 
 - `app/`: interfaz, API, modelo y laboratorio local.
 - `casos_publicos/`: manifiesto y avisos con procedencia.
-- `evidencias/`: resultados de validación conservados.
-- `framework_profesor/`: material docente original, sin modificaciones.
 - `integrar_recon.py`: importación offline de reportes.
-- `Guia_PC02_Exposicion.pdf`: guía de uso e integración.
 
-Las sesiones se crean localmente en `sesiones/` y no se incluyen en Git.
+Las sesiones se crean localmente en `sesiones/` y no se incluyen en Git. La validación genera resultados en `evidencias/`, también excluidos.
+
+`ejemplo_recon_sintetico.json` es un dato de prueba utilizado por las pruebas automatizadas y el importador.
 
 ## Validación
 
@@ -49,4 +48,4 @@ python app/validate.py
 
 Prototipo académico. Las métricas del clasificador corresponden a datos sintéticos y no demuestran eficacia ante ataques reales. El análisis de dependencias tiene cobertura limitada y no instala parches. La contención modifica exclusivamente el servicio de prueba; no interviene el firewall ni otros equipos.
 
-El framework docente se conserva como material de referencia e integración; sus derechos corresponden a sus autores. No se otorga una licencia de redistribución sobre materiales de terceros.
+Los reportes de reconocimiento se importan como JSON; las herramientas que los generan no son necesarias para ejecutar Centinela. Los archivos de `casos_publicos/` son datos de entrada necesarios para el caso incluido.

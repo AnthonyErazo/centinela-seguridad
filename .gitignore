@@ -8,3 +8,14 @@ sesiones/
 *.zip
 .DS_Store
 Thumbs.db
+
+# Documentos y resultados locales; no forman parte de la distribucion
+*.pdf
+evidencias/
+framework_profesor/
+LEEME_PRIMERO.txt
+GUION*.txt
+# Controles de despliegue temporal locales
+INICIAR_TUNEL.cmd
+DETENER_TUNEL.cmd
+TUNEL_TEMPORAL.ps1

@@ -1,6 +1,0 @@
-# Este framework usa solo la biblioteca estandar de Python 3.10+.
-# No requiere instalar paquetes de Python.
-#
-# Herramientas externas del sistema (instalalas en tu Kali/lab):
-#   - nmap   (descubrimiento, puertos, servicios)
-#   - dig    (enumeracion DNS; paquete dnsutils / bind-tools)

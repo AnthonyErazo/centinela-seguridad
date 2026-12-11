@@ -1,9 +1,0 @@
-{
-  "_comentario": "Configuracion opcional de cada agente. Todo tiene valores por defecto razonables.",
-  "host_discovery": { "timeout": 300 },
-  "port_scan": { "ports": "1-1000", "timeout": 600 },
-  "service_enum": { "default_scripts": true, "timeout": 900 },
-  "web_discovery": { "schemes": ["http", "https"] },
-  "dns_enum": { "timeout": 30 },
-  "dns_domains": ["lab.local"]
-}
